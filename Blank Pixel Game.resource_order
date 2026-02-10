@@ -1,0 +1,18 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_block","order":4,"path":"objects/obj_block/obj_block.yy",},
+    {"name":"obj_boss_bullet","order":10,"path":"objects/obj_boss_bullet/obj_boss_bullet.yy",},
+    {"name":"obj_boss_peppa","order":9,"path":"objects/obj_boss_peppa/obj_boss_peppa.yy",},
+    {"name":"obj_gameover","order":14,"path":"objects/obj_gameover/obj_gameover.yy",},
+    {"name":"obj_player","order":2,"path":"objects/obj_player/obj_player.yy",},
+    {"name":"obj_tp_point","order":12,"path":"objects/obj_tp_point/obj_tp_point.yy",},
+    {"name":"rm_gameover","order":13,"path":"rooms/rm_gameover/rm_gameover.yy",},
+    {"name":"spr_block","order":3,"path":"sprites/spr_block/spr_block.yy",},
+    {"name":"spr_player","order":1,"path":"sprites/spr_player/spr_player.yy",},
+    {"name":"spr_player2","order":7,"path":"sprites/spr_player2/spr_player2.yy",},
+    {"name":"Sprite4","order":6,"path":"sprites/Sprite4/Sprite4.yy",},
+    {"name":"Sprite5","order":8,"path":"sprites/Sprite5/Sprite5.yy",},
+    {"name":"Sprite6","order":11,"path":"sprites/Sprite6/Sprite6.yy",},
+  ],
+}
